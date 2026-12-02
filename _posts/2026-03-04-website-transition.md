@@ -22,6 +22,6 @@ Effective 20 November 2026, this website, our [GBIF Hosted Portal](./), is the n
 - [iDigBio's Events Hub](https://ufl.zoom.us/ze/hub/iDigBio), which hosts details of our upcoming webinars, conferences, and other online events,
 - [iDigBio's YouTube Page](https://www.youtube.com/@iDigBio), which hosts recordings of our events and webinars,
 - <img src="{{ site.data.images.InternetArchive.src }}" alt="{{ site.data.images.InternetArchive.alt }}" title="{{ site.data.images.InternetArchive.caption }}" style="margin: 1em 1em 1em 1em; float: right; width: 175px;">An [archive of iDigBio's legacy website and wiki](https://wayback.archive-it.org/17494/idigbio.org) created using the Internet Archive's Archive-It service,
-- and Migration of all content and accoutns from the legacy iDigBio IPT to the [GBIF U.S. IPT](https://ipt.gbif.us/).
+- and Migration of all content and accounts from the legacy iDigBio IPT to the [GBIF U.S. IPT](https://ipt.gbif.us/).
 
 We appreciate your patience and support as we work through these transitions!
